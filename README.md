@@ -12,7 +12,7 @@ My very first custom PCB designed in KiCad! It uses a 3V CR2032 coin cell batter
 
 ## Screenshots
 ![Schematic](kicad4.png)
-![PCB Layout](kicad.png)
+![PCB Layout](KiCad.png)
 ![3D View](kicad3.png)
 
 ## Slack Username
